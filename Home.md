@@ -14,4 +14,4 @@ Welcome to the ditm-mg-assignment-FauzaanMuhammed wiki!
 <br>
 <br>`
 Test
-Oh Brs don't work that's a bit `<br>`ash, don't you think?
+Oh HTML and Brs don't work? That's a bit `<br>`ash, don't you think?
